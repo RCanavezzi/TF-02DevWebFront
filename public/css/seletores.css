@@ -1,0 +1,69 @@
+.content ul.demo {
+    list-style: none;
+    margin: 0;
+}
+
+.content ul.demo>li {
+    border-left: 2px solid transparent;
+    background-color: #F0F0F0;
+    padding: 8px;
+    margin-bottom: 2px;
+}
+
+.content ul.demo>li.selected {
+    border-left: 2px solid #000;
+    background-color: #00FF00;
+}
+
+
+/** CODAR SELETORES **/
+
+.content ul.demo>li:first-child {
+    background-color: yellow;
+}
+
+/** Continue aqui **/
+
+.content ul.demo>li:first-child {
+    background-color: yellow;
+}
+
+.content ul.demo>li:nth-child(2) {
+    background-color: blue;
+}
+
+.content ul.demo>li:nth-child(3) {
+    font-style: italic;
+}
+
+.content ul.demo>li.selected:not(:nth-child(2)):not(:nth-child(3)) {
+    color: green;
+}
+
+.content ul.demo>li:nth-last-child(-n+2) {
+    font-weight: bold;
+}
+
+.content ul.demo>li:first-child,
+.content ul.demo>li:last-child {
+    border-right: 2px solid red;
+}
+
+.content ul.demo>li:nth-child(even) {
+    color: purple;
+}
+
+.content ul.demo>li:nth-child(odd) {
+    color: orange;
+}
+
+@media (max-width: 767px) {
+    main {
+        flex-direction: column;
+    }
+
+    .content,
+    aside {
+        width: 100%;
+    }
+}
